@@ -67,3 +67,4 @@ if encontrado:
 
     # Abrir la página de Instagram con el tag elegido
     webbrowser.open(f'https://www.instagram.com/explore/tags/{tage}')
+print("hola")
